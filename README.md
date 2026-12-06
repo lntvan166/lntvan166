@@ -1,32 +1,30 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="Nolan Le — Engineering Lead &amp; Indie Builder" src="./assets/banner-light.svg" width="100%">
+  <img alt="Nolan Le, Engineering Lead and Indie Builder" src="./assets/banner-light.svg" width="100%">
 </picture>
 
 <br>
 
-Engineering Lead at **Hasaki Group** (Vietnam's largest beauty retail & omnichannel e-commerce chain) and founder of **[Irok Labs](https://iroklabs.com)**. I take rough prototypes and business specs straight to production — usually in 1–2 weeks.
+I lead engineering at Hasaki Group, Vietnam's largest beauty retail and e-commerce chain, and build commercial apps at [Irok Labs](https://iroklabs.com). Outside my day job, I take rough prototypes and specs into production in 1 to 2 week fixed-scope sprints.
 
-### What I Ship for Clients
+### What I take on
 
-| Engagement | Deliverables | Scope |
-| :--- | :--- | :--- |
-| **Prototype → Production** | Turn AI-generated / vibe-coded demos into deployed software: auth, Stripe billing, Postgres migrations, security hardening, Docker/VPS setup. | 1–2 weeks |
-| **Custom Shopify & E-commerce** | Inventory/restock automation, OAuth, webhooks, ERP/POS sync, and merchant tools built with real high-volume retail ops experience. | 1–2 weeks |
-| **Internal Tools & AI DevTools** | Fast Go/TypeScript/Rust utilities, IDE extensions, and coding-agent workflows that teams actually run daily. | 1–2 weeks |
+| Work | Details |
+| :--- | :--- |
+| Prototype to production | Taking AI-generated demos or early MVPs and wiring up auth, Stripe billing, Postgres migrations, security hardening, and Docker/VPS deployment. |
+| Custom Shopify and retail tools | Inventory and restock workflows, OAuth, webhooks, ERP/POS sync, and merchant apps shaped by high-volume retail operations. |
+| Internal tools and AI devtools | Go, TypeScript, and Rust utilities, IDE extensions, and agent tooling for engineering teams. |
 
-### Selected Work
+### Selected work
 
-- **[ClaudeGate](https://github.com/lntvan166/claudegate)** & **[Desktop](https://github.com/lntvan166/claudegate-desktop)** — Diff, accept, or revert every file Claude Code touches in one click (VS Code / Open VSX + Rust/Tauri app).
-- **[Paddock](https://github.com/lntvan166/paddock)** ([live](https://trypaddock.vercel.app)) — Mobile-first PWA dashboard to monitor and answer AI coding agents over Unix sockets, shipped with a Homebrew tap.
-- **[Irok Labs](https://iroklabs.com)** — Commercial Shopify apps and Zero-Data-Egress Atlassian Forge apps (Runs on Atlassian).
-- **[MaxDash](https://github.com/lntvan166/maxdash)** — Reverse-engineered docs, test vectors, and UI templates for Yamaha NMAX / XMAX TFT dashes.
-- **[Cucumber Jump](https://github.com/lntvan166/cucumber-jump-ext)** — Published IDE extension bridging Gherkin `.feature` files with Go step maps in monorepos.
+- [ClaudeGate](https://github.com/lntvan166/claudegate) and [ClaudeGate Desktop](https://github.com/lntvan166/claudegate-desktop): review every file Claude Code edits, then accept or revert changes in one click (VS Code / Open VSX and a Rust/Tauri desktop app).
+- [Paddock](https://github.com/lntvan166/paddock) ([live](https://trypaddock.vercel.app)): mobile PWA dashboard for monitoring and answering AI coding agents over Unix sockets, distributed via a Homebrew tap.
+- [Irok Labs](https://iroklabs.com): commercial Shopify apps and Zero Data Egress Atlassian Forge apps (Runs on Atlassian).
+- [MaxDash](https://github.com/lntvan166/maxdash): reverse-engineered protocol docs, test vectors, and UI templates for Yamaha NMAX and XMAX TFT dashes.
+- [Cucumber Jump](https://github.com/lntvan166/cucumber-jump-ext): published IDE extension linking Gherkin `.feature` files to Go step maps across monorepos.
 
 ### Stack
 
 `Go` · `TypeScript` · `Rust / Tauri` · `React / Svelte` · `PostgreSQL` · `Docker / Caddy` · `Shopify API` · `Atlassian Forge`
 
----
-
-Fixed-scope sprints only. Reach me at **admin@iroklabs.com** or **[iroklabs.com](https://iroklabs.com)**.
+Available for select fixed-scope sprints. Email `admin@iroklabs.com` or visit [iroklabs.com](https://iroklabs.com).
