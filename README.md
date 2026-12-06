@@ -5,7 +5,7 @@
 
 <br>
 
-I lead engineering at Hasaki Group, Vietnam's largest beauty retail and e-commerce chain, and build commercial apps at [Irok Labs](https://iroklabs.com). Outside my day job, I take rough prototypes and specs into production in 1 to 2 week fixed-scope sprints.
+I lead engineering across retail, e-commerce, and logistics at Hasaki Group (Vietnam's largest beauty retail chain) and build commercial apps at [Irok Labs](https://iroklabs.com). Outside my day job, I take rough prototypes and specs into production in 1 to 2 week fixed-scope sprints.
 
 ### What I take on
 
