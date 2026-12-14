@@ -24,6 +24,6 @@ I lead engineering across retail, e-commerce, and logistics at Hasaki Group (Vie
 
 ### Stack
 
-`Go` · `TypeScript` · `Rust / Tauri` · `React / Svelte` · `PostgreSQL` · `Docker / Caddy` · `Shopify API` · `Atlassian Forge`
+`Go` · `TypeScript` · `Rust / Tauri` · `React / Svelte` · `PostgreSQL` · `Docker / Caddy`
 
 Available for select fixed-scope sprints.
